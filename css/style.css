@@ -551,3 +551,6 @@ a.org:hover::after { opacity: 1; }
 
 @media (max-width: 980px) { .now-grid { grid-template-columns: 1fr; } }
 @media (prefers-reduced-motion: reduce) { .pulse::after { animation: none; } }
+
+/* Longer counts ("596 of 624") need smaller type to stay inside the ring */
+.ring-label strong { font-size: 24px; }
